@@ -1,0 +1,30 @@
+/* Basic page styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #280d6a;
+    color: rgb(247, 217, 217);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 200px;
+}
+
+/* Main heading */
+
+h1 {
+    font-size: 50px;
+    color: #f0e13c;
+    margin-bottom: 20px;
+}
+
+/* Paragraph */
+
+p {
+    font-size: 20px;
+    color: #c38528;
+}
